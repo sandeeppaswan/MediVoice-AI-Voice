@@ -1,0 +1,47 @@
+
+
+*.wav
+*.mp3
+*.m4a
+*.onnx
+*.onnx.json
+*.log
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+venv/
+venv313/
+.venv/
+env/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Audio and log files
+*.wav
+*.log
+
+# Java / Spring Boot build files
+target/
+build/
+.gradle/
+
+# IntelliJ files
+.idea/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Secrets and certificates
+*.pem
+*.key
+*.jks
+*.keystore
